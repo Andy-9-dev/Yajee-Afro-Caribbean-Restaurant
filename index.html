@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yajee - Afro-Caribbean Restaurant Berlin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide@latest"></link>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">YAJEE</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="reserve-btn" onclick="document.getElementById('reservations').scrollIntoView({behavior: 'smooth'})">Reserve a Table</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home" style="background-image: url('Images/santiago-munoz-FGECxLbjpKg-unsplash.jpg')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-label">Afro-Caribbean Cuisine · Berlin</p>
+            <h1 class="hero-title">Where African Soul<br>Meets Berlin Nights</h1>
+            <p class="hero-subtitle">An unforgettable dining experience rooted in culture, crafted with passion</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="document.getElementById('reservations').scrollIntoView({behavior: 'smooth'})">Reserve a Table</button>
+                <button class="btn-secondary" onclick="document.getElementById('menu').scrollIntoView({behavior: 'smooth'})">Explore Menu</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section id="introduction" class="fade-in">
+        <div class="section-content">
+            <div class="intro-grid">
+                <div class="intro-image" style="background-image: url('Images/santiago-munoz-FGECxLbjpKg-unsplash.jpg');">
+                    <img src="Images/andrew-seaman-sQopSb2K0CU-unsplash.jpg" alt="Yajee Restaurant">
+                    <div class="intro-image-overlay"></div>
+                </div>
+                <div class="intro-text">
+                    <p class="section-label">Our Story</p>
+                    <h2>Born from Culture.<br>Built with Passion.</h2>
+                    <p>Yajee was born from a deep love for Afro-Caribbean flavours and a desire to bring them to the heart of Berlin. Established in 2024, we blend the rich culinary traditions of West Africa and the Caribbean into an experience that is bold, soulful and unforgettable.</p>
+                    <div class="intro-details">
+                        <p><strong>Location:</strong> Lietzenburger Str 20B, 10789 Berlin</p>
+                        <p><strong>Hours:</strong> Tue-Thu 6PM-11PM | Fri-Sat 6PM-12AM | Sun 5PM-10PM | Closed Mondays</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="fade-in">
+        <div class="section-content">
+            <p class="section-label">What We Serve</p>
+            <h2 class="section-title">A Journey Through Flavour</h2>
+            
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="starters">Starters</button>
+                <button class="menu-tab" data-category="mains">Mains</button>
+                <button class="menu-tab" data-category="sides">Sides</button>
+                <button class="menu-tab" data-category="drinks">Drinks</button>
+                <button class="menu-tab" data-category="desserts">Desserts</button>
+            </div>
+
+            <!-- Starters -->
+            <div class="menu-items active" data-category="starters">
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Jollof Croquettes</div>
+                        <div class="menu-item-desc">Golden-fried rice croquettes with spiced tomato aioli</div>
+                    </div>
+                    <div class="menu-item-price">€8.50</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Plantain Chips with Mojo</div>
+                        <div class="menu-item-desc">Crispy plantain slices with garlic and cilantro dipping sauce</div>
+                    </div>
+                    <div class="menu-item-price">€7.00</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Akara Bites</div>
+                        <div class="menu-item-desc">Black-eyed pea fritters with tamarind glaze</div>
+                    </div>
+                    <div class="menu-item-price">€8.00</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Shrimp Pepperpot</div>
+                        <div class="menu-item-desc">Spiced Caribbean shrimp in a rich coconut broth</div>
+                    </div>
+                    <div class="menu-item-price">€12.00</div>
+                </div>
+            </div>
+
+            <!-- Mains -->
+            <div class="menu-items" data-category="mains">
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Jollof Rice with Grilled Chicken</div>
+                        <div class="menu-item-desc">Aromatic West African rice with herb-marinated chicken breast</div>
+                    </div>
+                    <div class="menu-item-price">€18.50</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Suya Spiced Beef Skewers</div>
+                        <div class="menu-item-desc">Grilled beef with peanut spice rub, served with rice and greens</div>
+                    </div>
+                    <div class="menu-item-price">€22.00</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Caribbean Fish Stew</div>
+                        <div class="menu-item-desc">Fresh catch in coconut and okra broth with plantain</div>
+                    </div>
+                    <div class="menu-item-price">€20.00</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Egusi Soup with Fufu</div>
+                        <div class="menu-item-desc">Traditional melon seed soup with cassava and plantain fufu</div>
+                    </div>
+                    <div class="menu-item-price">€16.50</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Oxtail Ragout</div>
+                        <div class="menu-item-desc">Slow-braised oxtail in red wine and spice, with root vegetables</div>
+                    </div>
+                    <div class="menu-item-price">€24.00</div>
+                </div>
+            </div>
+
+            <!-- Sides -->
+            <div class="menu-items" data-category="sides">
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Jollof Rice</div>
+                        <div class="menu-item-desc">Fragrant tomato-infused rice</div>
+                    </div>
+                    <div class="menu-item-price">€5.50</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Fried Plantain</div>
+                        <div class="menu-item-desc">Golden-fried sweet plantain slices</div>
+                    </div>
+                    <div class="menu-item-price">€4.50</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Collard Greens</div>
+                        <div class="menu-item-desc">Slow-cooked with garlic and smoked spices</div>
+                    </div>
+                    <div class="menu-item-price">€5.00</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Cassava Bread</div>
+                        <div class="menu-item-desc">Crispy cassava flatbread with herb butter</div>
+                    </div>
+                    <div class="menu-item-price">€4.00</div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="menu-items" data-category="drinks">
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Hibiscus Punch</div>
+                        <div class="menu-item-desc">Refreshing house-made hibiscus with ginger and lime</div>
+                    </div>
+                    <div class="menu-item-price">€5.00</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Mango Lassi</div>
+                        <div class="menu-item-desc">Creamy yogurt drink with fresh mango and cardamom</div>
+                    </div>
+                    <div class="menu-item-price">€5.50</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Rum Punch</div>
+                        <div class="menu-item-desc">Caribbean classic with aged rum, tropical fruits and spice</div>
+                    </div>
+                    <div class="menu-item-price">€9.00</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Ginger Beer</div>
+                        <div class="menu-item-desc">Spicy house-made ginger beer with fresh lime</div>
+                    </div>
+                    <div class="menu-item-price">€4.50</div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-items" data-category="desserts">
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Coconut Panna Cotta</div>
+                        <div class="menu-item-desc">Silky coconut cream with passion fruit coulis</div>
+                    </div>
+                    <div class="menu-item-price">€7.50</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Plantain Tart</div>
+                        <div class="menu-item-desc">Caramelized plantain in buttery pastry with vanilla cream</div>
+                    </div>
+                    <div class="menu-item-price">€8.00</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Chocolate Avocado Mousse</div>
+                        <div class="menu-item-desc">Rich dark chocolate with creamy avocado and lime zest</div>
+                    </div>
+                    <div class="menu-item-price">€7.00</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Mango Sorbet</div>
+                        <div class="menu-item-desc">Refreshing house-made mango sorbet with mint</div>
+                    </div>
+                    <div class="menu-item-price">€6.00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="fade-in">
+        <div class="section-content">
+            <p class="section-label">The Experience</p>
+            <h2 class="section-title">More Than a Meal</h2>
+            
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"></path>
+                        </svg>
+                    </div>
+                    <h3>Authentic Recipes</h3>
+                    <p>Dishes rooted in generations of Afro-Caribbean tradition, honoring the heritage and soul of our culinary roots</p>
+                </div>
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-13c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5z"></path>
+                        </svg>
+                    </div>
+                    <h3>Premium Ingredients</h3>
+                    <p>Only the finest, freshest ingredients make it to your plate, sourced with care and respect for quality</p>
+                </div>
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3>Warm Hospitality</h3>
+                    <p>Every guest is family at Yajee, treated with genuine warmth and attentive care from the moment you arrive</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="fade-in">
+        <div class="section-content">
+            <p class="section-label">Gallery</p>
+            <h2 class="section-title">A Feast for the Eyes</h2>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="Images/Screenshot 2026-05-16 000901.png" alt="Gallery 1">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="8" x2="12" y2="16"></line>
+                            <line x1="8" y1="12" x2="16" y2="12"></line>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Screenshot 2026-05-16 000910.png" alt="Gallery 2">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="8" x2="12" y2="16"></line>
+                            <line x1="8" y1="12" x2="16" y2="12"></line>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Screenshot 2026-05-16 001008.png" alt="Gallery 3">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="8" x2="12" y2="16"></line>
+                            <line x1="8" y1="12" x2="16" y2="12"></line>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Screenshot 2026-05-16 001022.png" alt="Gallery 4">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="8" x2="12" y2="16"></line>
+                            <line x1="8" y1="12" x2="16" y2="12"></line>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservations">
+        <div class="reservations-container">
+            <div class="reservations-info">
+                <h2>Ready to Experience Yajee?</h2>
+                <div class="reservations-details">
+                    <p><strong>Address:</strong><br>Lietzenburger Str 20B<br>10789 Berlin, Germany</p>
+                    <p style="margin-top: 1.5rem;"><strong>Phone:</strong><br>+49 30 XXXX XXXX</p>
+                    <p style="margin-top: 1.5rem;"><strong>Email:</strong><br>hello@yajee-berlin.de</p>
+                </div>
+            </div>
+            <div class="reservations-form">
+                <form id="reservationForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+49 30 XXXX XXXX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">Select number of guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7">7 Guests</option>
+                            <option value="8">8+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="requests">Special Requests</label>
+                        <textarea id="requests" name="requests" placeholder="Any dietary requirements or special occasions?"></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">Confirm Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">YAJEE</div>
+                <p>Afro-Caribbean cuisine rooted in tradition, crafted with passion in the heart of Berlin.</p>
+                <div class="social-icons">
+                    <a href="#" title="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <circle cx="17.5" cy="6.5" r="1.5"></circle>
+                        </svg>
+                    </a>
+                    <a href="#" title="TikTok">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#reservations">Reservations</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>Tuesday - Thursday<br>6:00 PM - 11:00 PM</p>
+                <p style="margin-top: 1rem;">Friday - Saturday<br>6:00 PM - 12:00 AM</p>
+                <p style="margin-top: 1rem;">Sunday<br>5:00 PM - 10:00 PM</p>
+                <p style="margin-top: 1rem;"><strong>Closed Mondays</strong></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Yajee Restaurant Berlin. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        :root {
+            --dark-bg: #1A0F0A;
+            --darker-bg: #0D0806;
+            --gold: #C9953C;
+            --amber: #8B5E2E;
+            --cream: #F5ECD7;
+            --muted: #A89968;
+            --card-bg: #2A1F18;
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--cream);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" result="noise"/><feColorMatrix in="noise" type="saturate" values="0"/></filter><rect width="100" height="100" fill="%231A0F0A" filter="url(%23noise)" opacity="0.03"/></svg>');
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1.5rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: transparent;
+            transition: background 0.6s ease, backdrop-filter 0.6s ease;
+        }
+
+        nav.scrolled {
+            background: rgba(13, 8, 6, 0.85);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .reserve-btn {
+            background: var(--gold);
+            color: var(--darker-bg);
+            padding: 0.75rem 1.8rem;
+            border: none;
+            border-radius: 2px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        .reserve-btn:hover {
+            background: var(--amber);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(201, 149, 60, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(13, 8, 6, 0.5);
+            z-index: 5;
+        }
+
+        .hero-content {
+            animation: fadeInUp 1.2s ease-out 0.3s both;
+            z-index: 10;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-label {
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            color: var(--gold);
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            font-weight: 700;
+            color: var(--cream);
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            max-width: 900px;
+            letter-spacing: -1px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--muted);
+            margin-bottom: 3rem;
+            max-width: 600px;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--darker-bg);
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 2px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .btn-primary:hover {
+            background: var(--amber);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 32px rgba(201, 149, 60, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--gold);
+            padding: 1rem 2.5rem;
+            border: 2px solid var(--gold);
+            border-radius: 2px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold);
+            color: var(--darker-bg);
+            transform: translateY(-3px);
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+            z-index: 10;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(10px); }
+        }
+
+        .scroll-indicator svg {
+            width: 24px;
+            height: 24px;
+            stroke: var(--gold);
+            stroke-width: 2;
+        }
+
+        /* Sections */
+        section {
+            padding: 6rem 3rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" result="noise"/><feColorMatrix in="noise" type="saturate" values="0"/></filter><rect width="100" height="100" fill="%231A0F0A" filter="url(%23noise)" opacity="0.02"/></svg>');
+            pointer-events: none;
+        }
+
+        .section-content {
+            position: relative;
+            z-index: 3;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            color: var(--gold);
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--cream);
+            margin-bottom: 3rem;
+            line-height: 1.2;
+        }
+
+        /* Introduction Section */
+        #introduction {
+            background-color: var(--dark-bg);
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .intro-image {
+            width: 100%;
+            height: 500px;
+            background: linear-gradient(135deg, var(--amber) 0%, var(--gold) 100%);
+            border-radius: 2px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .intro-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .intro-image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(13, 8, 6, 0.5);
+            z-index: 2;
+        }
+
+        .intro-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--cream);
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+        }
+
+        .intro-text p {
+            font-size: 1.05rem;
+            color: var(--muted);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .intro-details {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(201, 149, 60, 0.3);
+        }
+
+        .intro-details p {
+            font-size: 0.95rem;
+            color: var(--cream);
+            margin-bottom: 0.5rem;
+        }
+
+        .intro-details strong {
+            color: var(--gold);
+        }
+
+        /* Menu Section */
+        #menu {
+            background-color: var(--darker-bg);
+        }
+
+        .menu-tabs {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+            border-bottom: 1px solid rgba(201, 149, 60, 0.2);
+            padding-bottom: 1.5rem;
+        }
+
+        .menu-tab {
+            background: none;
+            border: none;
+            color: var(--muted);
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            padding: 0.5rem 0;
+            position: relative;
+            transition: color 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .menu-tab.active {
+            color: var(--gold);
+        }
+
+        .menu-tab.active::after {
+            content: '';
+            position: absolute;
+            bottom: -1.5rem;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--gold);
+        }
+
+        .menu-items {
+            display: none;
+        }
+
+        .menu-items.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid rgba(201, 149, 60, 0.15);
+            transition: var(--transition);
+        }
+
+        .menu-item:hover {
+            padding-left: 1rem;
+            border-bottom-color: rgba(201, 149, 60, 0.4);
+        }
+
+        .menu-item-info {
+            flex: 1;
+        }
+
+        .menu-item-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--cream);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .menu-item-desc {
+            font-size: 0.9rem;
+            color: var(--muted);
+            line-height: 1.5;
+        }
+
+        .menu-item-price {
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-left: 2rem;
+            white-space: nowrap;
+        }
+
+        /* Experience Section */
+        #experience {
+            background-color: var(--dark-bg);
+        }
+
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .experience-card {
+            text-align: center;
+            padding: 2rem;
+            transition: var(--transition);
+        }
+
+        .experience-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .experience-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .experience-icon svg {
+            width: 100%;
+            height: 100%;
+            stroke: var(--gold);
+            stroke-width: 1.5;
+            fill: none;
+        }
+
+        .experience-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--cream);
+            margin-bottom: 1rem;
+        }
+
+        .experience-card p {
+            color: var(--muted);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        /* Gallery Section */
+        #gallery {
+            background-color: var(--darker-bg);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 1;
+            border-radius: 2px;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(13, 8, 6, 0.6);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay svg {
+            width: 40px;
+            height: 40px;
+            stroke: var(--gold);
+            stroke-width: 1.5;
+        }
+
+        /* Reservations Section */
+        #reservations {
+            background-color: var(--dark-bg);
+            padding: 0;
+        }
+
+        .reservations-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 600px;
+        }
+
+        .reservations-info {
+            background-color: var(--darker-bg);
+            padding: 4rem 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .reservations-info h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--cream);
+            margin-bottom: 2rem;
+            line-height: 1.3;
+        }
+
+        .reservations-details {
+            margin-top: 2rem;
+        }
+
+        .reservations-details p {
+            color: var(--muted);
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+
+        .reservations-details strong {
+            color: var(--gold);
+        }
+
+        .reservations-form {
+            background-color: var(--dark-bg);
+            padding: 4rem 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            color: var(--cream);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            background-color: rgba(42, 31, 24, 0.6);
+            border: 1px solid rgba(201, 149, 60, 0.3);
+            color: var(--cream);
+            font-family: 'Inter', sans-serif;
+            border-radius: 2px;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: var(--muted);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            background-color: rgba(42, 31, 24, 0.8);
+            box-shadow: 0 0 0 3px rgba(201, 149, 60, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-submit {
+            background: var(--gold);
+            color: var(--darker-bg);
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 2px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: 1rem;
+        }
+
+        .form-submit:hover {
+            background: var(--amber);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(201, 149, 60, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--darker-bg);
+            border-top: 1px solid rgba(201, 149, 60, 0.3);
+            padding: 4rem 3rem 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--cream);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-section a {
+            color: var(--muted);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+        }
+
+        .footer-section p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--gold);
+            border-radius: 50%;
+            color: var(--gold);
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            background: var(--gold);
+            color: var(--darker-bg);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(201, 149, 60, 0.2);
+            padding-top: 2rem;
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: var(--transition);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                padding: 1rem 1.5rem;
+            }
+
+            .logo {
+                font-size: 1.3rem;
+            }
+
+            .nav-links {
+                gap: 1.5rem;
+                font-size: 0.85rem;
+            }
+
+            .reserve-btn {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.8rem;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 4rem 1.5rem;
+            }
+
+            .intro-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .intro-image {
+                height: 300px;
+            }
+
+            .experience-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .reservations-container {
+                grid-template-columns: 1fr;
+            }
+
+            .reservations-info,
+            .reservations-form {
+                padding: 2rem 1.5rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .menu-tabs {
+                gap: 1rem;
+            }
+
+            .menu-tab {
+                font-size: 0.85rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 1.8rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                width: 100%;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .reserve-btn {
+                display: none;
+            }
+        }
+    </style>
+
+    <script>
+        // Navigation scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Menu tab switching
+        const menuTabs = document.querySelectorAll('.menu-tab');
+        menuTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const category = tab.dataset.category;
+                
+                // Remove active class from all tabs and items
+                menuTabs.forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.menu-items').forEach(item => item.classList.remove('active'));
+                
+                // Add active class to clicked tab and corresponding items
+                tab.classList.add('active');
+                document.querySelector(`.menu-items[data-category="${category}"]`).classList.add('active');
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Form submission
+        document.getElementById('reservationForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your reservation request! We will contact you shortly to confirm.');
+            document.getElementById('reservationForm').reset();
+        });
+
+        // Smooth scroll for buttons
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
